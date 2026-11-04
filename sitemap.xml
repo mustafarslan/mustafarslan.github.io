@@ -105,6 +105,22 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://mustafarslan.me/projects/monerex</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mustafarslan.me/projects/monerex"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mustafarslan.me/projects/monerex?lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mustafarslan.me/projects/monerex"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mustafarslan.me/projects/aleph-zero</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mustafarslan.me/projects/aleph-zero"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mustafarslan.me/projects/aleph-zero?lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mustafarslan.me/projects/aleph-zero"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://mustafarslan.me/projects/fidus</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://mustafarslan.me/projects/fidus"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://mustafarslan.me/projects/fidus?lang=tr"/>
