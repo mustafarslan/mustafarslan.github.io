@@ -5,7 +5,7 @@
     <link>https://mustafarslan.me</link>
     <description>Ideas, notes, and shorter-form writing.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 06 Dec 2026 16:27:33 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 16:36:41 GMT</lastBuildDate>
     <atom:link href="https://mustafarslan.me/rss.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Glue Tax: A problem &quot;proudly&quot; created by AI</title>
@@ -39,7 +39,7 @@
 <li><strong>Systems engineering.</strong> Xu et al. studied configuration in widely used system software. Up to 54.1% of parameters were rarely set by any user, and up to 48.5% of configuration issues came from users struggling to find or set the right parameter. In one storage system, 51.9% of parameters could be removed with little impact on existing users [4].</li>
 <li><strong>Marketing.</strong> Thompson, Hamilton and Rust showed that buyers weigh capability more than usability before they use a product, and usability more after. So people pick feature-loaded products and end up less satisfied. The authors named this “feature fatigue” [5].</li>
 <li><strong>Psychology.</strong> In Iyengar and Lepper’s jam study, a display of 24 jams drew more shoppers than a display of 6, yet people were far more likely to buy when they saw the smaller one [6]. The effect does not appear everywhere, and a later meta-analysis found it depends heavily on context [7]. Still, options that attract first and paralyse later will feel familiar to anyone who has opened a settings page.</li>
-<li><strong>Organisational sociology.</strong> Charles Perrow studied accidents such as Three Mile Island and named two dangerous properties: interactive complexity and tight coupling. His sharpest point fits glue well: adding more safety devices, the usual response to a failure, can shrink the safety margin further [8].</li>
+<li><strong>Organisational sociology.</strong> Charles Perrow studied accidents such as Three Mile Island and named two dangerous properties: interactive complexity and tight coupling. His sharpest point fits glue well: adding more safety devices, the usual response to a failure, can add complexity and make a system more accident-prone [8].</li>
 <li><strong>Management science.</strong> Herbert Simon described complex systems as nearly decomposable hierarchies, where parts interact strongly inside a subsystem and weakly between subsystems [9]. That is horizontal complexity in one sentence.</li>
 </ul>
 <p>Every connection is something to understand, test and keep alive. Glue grows faster than the value it connects.</p>
@@ -94,15 +94,15 @@
 <li>H. A. Simon. “The Architecture of Complexity.” Proceedings of the American Philosophical Society 106(6), 1962, pp. 467-482. <a href="https://homes.cs.washington.edu/~ztatlock/599z-17sp/papers/complexity-simon-62.pdf" target="_blank" rel="noopener noreferrer">PDF</a></li>
 <li>Y. Wu, D. Wermke, Z. S. Li, K. T. Stolee, B. Xu. “From Delegation to Action Approval: An Exploratory Study of Developers’ Practices in Collaborating with AI Coding Agents.” 2026. <a href="https://arxiv.org/pdf/2611.10058" target="_blank" rel="noopener noreferrer">arXiv:2611.10058</a></li>
 <li>A. Griffiths. “Agent pull requests are everywhere. Here’s how to review them.” GitHub Blog, May 7, 2026. <a href="https://github.blog/ai-and-ml/generative-ai/agent-pull-requests-are-everywhere-heres-how-to-review-them/" target="_blank" rel="noopener noreferrer">Link</a></li>
-<li>The “one more feature instead of a customer” meme. <a href="https://share.google/cfIwPIsF8KmEfQ0WZ" target="_blank" rel="noopener noreferrer">Link 1</a>, <a href="https://share.google/dLTQCmFnV3N5wDf60" target="_blank" rel="noopener noreferrer">Link 2</a></li>
-<li>E. Evans. <em>Domain-Driven Design: Tackling Complexity in the Heart of Software.</em> Addison-Wesley, 2003.</li>
+<li>The “one more feature instead of a customer” meme. <a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-NUZ8OD5JL4_pMXWOPgtHY0IAdGfKrB5elo9daQwIpZi_MQJ5jEWbdBs&amp;s=10" target="_blank" rel="noopener noreferrer">Image 1</a>, <a href="https://www.reddit.com/media?url=https%3A%2F%2Fpreview.redd.it%2Fevery-saas-owner-can-relate-v0-mw4we7e7h9ph1.jpeg%3Fwidth%3D1080%26crop%3Dsmart%26auto%3Dwebp%26s%3D9306b6b440245ba6d7414ae8151d6d2b1008c088" target="_blank" rel="noopener noreferrer">Image 2 (Reddit)</a></li>
+<li>E. Evans. <em>Domain-Driven Design: Tackling Complexity in the Heart of Software.</em> Addison-Wesley Professional, 2003.</li>
 <li>M. Fowler. “Bounded Context.” January 15, 2014. <a href="https://martinfowler.com/bliki/BoundedContext.html" target="_blank" rel="noopener noreferrer">Link</a></li>
 <li>M. E. Conway. “How Do Committees Invent?” Datamation 14(4), April 1968. <a href="https://www.melconway.com/research/committees.html" target="_blank" rel="noopener noreferrer">Link</a></li>
 <li>D. Sarkis. “Building agents: When to fold subagents into your main agent loop.” Anthropic, October 22, 2026. <a href="https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop" target="_blank" rel="noopener noreferrer">Link</a></li>
 <li>“Make It Work Make It Right Make It Fast.” C2 wiki, citing S. C. Johnson and B. W. Kernighan, Byte, August 1983. <a href="https://kidneybone.com/c2/wiki/MakeItWorkMakeItRightMakeItFast" target="_blank" rel="noopener noreferrer">Link</a></li>
 <li>Y. Wang, X. Shen, Y. Han, M. Backes, P.-Y. Chen, T.-Y. Ho. “OrgAgent: Organize Your Multi-Agent System like a Company.” April 2026. <a href="https://arxiv.org/html/2604.01020v1" target="_blank" rel="noopener noreferrer">arXiv:2604.01020</a></li>
 <li>X. Guo et al. “Embodied LLM Agents Learn to Cooperate in Organized Teams.” 2024. <a href="https://arxiv.org/pdf/2403.12482" target="_blank" rel="noopener noreferrer">arXiv:2403.12482</a></li>
-<li>B. Vigliarolo. “‘AI brain fry’ affects employees managing too many agents.” The Register, March 9, 2026, reporting on BCG, Harvard Business Review, March 2026. <a href="https://www.theregister.com/2026/03/09/ai_brain_fry_managing_agents/" target="_blank" rel="noopener noreferrer">Link</a></li>
+<li>B. Vigliarolo. “‘AI brain fry’ affects employees managing too many agents.” The Register, March 9, 2026, reporting on J. Bedard, M. Kropp, M. Hsu, O. T. Karaman, J. Hawes, G. Rosen Kellerman (BCG), “When Using AI Leads to ‘Brain Fry’”, Harvard Business Review, March 5, 2026 (<a href="https://hbr.org/2026/03/when-using-ai-leads-to-brain-fry" target="_blank" rel="noopener noreferrer">HBR</a>). <a href="https://www.theregister.com/2026/03/09/ai_brain_fry_managing_agents/" target="_blank" rel="noopener noreferrer">Link</a></li>
 <li>T. Long, W. Shi, H. Mozannar, M. Murad, R. Hosn. “ParallelPilot: Supporting Coordination and Monitoring in Parallel AI Coding.” 2026. <a href="https://arxiv.org/html/2609.33113v1" target="_blank" rel="noopener noreferrer">arXiv:2609.33113</a></li>
 <li>P. Levels (@levelsio). “Everyone creates but nobody consumes.” X, December 4, 2026. <a href="https://x.com/levelsio/status/2128739070125965727" target="_blank" rel="noopener noreferrer">Link</a></li>
 <li>M. Monperrus. “The End of Code Review: Coding Agents Supersede Human Inspection.” 2026. <a href="https://arxiv.org/html/2606.13175v1" target="_blank" rel="noopener noreferrer">arXiv:2606.13175</a></li>
