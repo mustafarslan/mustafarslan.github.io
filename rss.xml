@@ -5,8 +5,111 @@
     <link>https://mustafarslan.me</link>
     <description>Ideas, notes, and shorter-form writing.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 12:45:32 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 16:27:33 GMT</lastBuildDate>
     <atom:link href="https://mustafarslan.me/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Glue Tax: A problem &quot;proudly&quot; created by AI</title>
+      <link>https://mustafarslan.me/blog/glue-tax</link>
+      <guid isPermaLink="true">https://mustafarslan.me/blog/glue-tax</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>AI made glue code, flags and extra agents nearly free to write. The Glue Tax is what we keep paying to maintain them, and a sparse, customer-first structure is how to pay less.</description>
+      <content:encoded><![CDATA[<p><em>More agents, more flags, fewer customers and we have a new problem</em></p>
+<h2 id="the-lifecycle-got-faster-the-craft-stayed-put"><a class="heading-anchor" href="#the-lifecycle-got-faster-the-craft-stayed-put" aria-hidden="true">#</a> The lifecycle got faster. The craft stayed put.</h2>
+<p>Over the last two years the software development lifecycle did not really change. It got optimised. We still plan, build, test, review and ship. Each step is faster now, and agents do some of them for us.</p>
+<p>Craftsmanship did not change at all. Knowing what to build, where the boundaries sit and when to stop is still the job. What changed is how cheap it became to skip that job.</p>
+<p>I think that is the most interesting shift of this era, and it comes with a cost I want to name.</p>
+<h2 id="a-gold-rush-with-the-wrong-shovels"><a class="heading-anchor" href="#a-gold-rush-with-the-wrong-shovels" aria-hidden="true">#</a> A gold rush with the wrong shovels</h2>
+<p>The mood right now reminds me of the early bitcoin rush. Excitement everywhere, opportunities that feel limitless, and a lot of people joining who do not yet understand the fundamentals. The energy is real and mostly good. The problem is where people dig.</p>
+<p>The research here is fairly consistent. In a preregistered CHI 2026 study at ETH Zürich, 100 university students built GUI programs purely by prompting, without seeing the code. Computer science achievement predicted how well they did (r = .39), and it stayed significant after controlling for general cognitive ability. Writing skill helped too (r = .29) [1]. One exploratory finding stands out: students who used LLMs more often scored lower.</p>
+<p>A separate analysis of 19,418 interaction turns from 110 undergraduates found the same split in behaviour. Top performers used AI to explore and ask questions. Weaker performers delegated and asked for ready-made answers [2].</p>
+<p>Fundamentals did not lose their value. They became the multiplier.</p>
+<h2 id="confidence-without-calibration"><a class="heading-anchor" href="#confidence-without-calibration" aria-hidden="true">#</a> Confidence without calibration</h2>
+<p>The Dunning-Kruger effect says the least skilled overestimate themselves the most. For AI-assisted work, I think that frame is outdated, and the data seems to agree.</p>
+<p>Two studies led from Aalto University (the first with N = 246) gave participants LSAT logical reasoning problems and ChatGPT. AI improved their scores, but everyone overestimated how well they did, and the classic curve disappeared. People who rated their own AI literacy higher were more overconfident, not less [3].</p>
+<p>So overconfidence is no longer a novice problem. Everyone gets a boost in confidence that is not backed by calibration. That probably deserves a name of its own. Here I want to name what it produces.</p>
+<h2 id="naming-it-the-glue-tax"><a class="heading-anchor" href="#naming-it-the-glue-tax" aria-hidden="true">#</a> Naming it: the Glue Tax</h2>
+<p>I find it useful to look at complexity on two axes.</p>
+<p><strong>Vertical complexity</strong> is a few business rules wrapped in a dense structure: complex connectivity, deep hierarchies, everything configurable. Many buttons, flags and key:value pairs that must be switched on or off in exactly the right combination.</p>
+<p><strong>Horizontal complexity</strong> is more business functionality with a sparse structure. Each capability does a real job for someone and connects to the rest through a few clear seams.</p>
+<p>By <strong>glue</strong> I mean the complexity whose only job is to keep everything working and connected: the adapters, flags, settings, integrations and orchestration that make a system more flexible and more adjustable. Glue does no business work on its own. Vertical systems are mostly glue.</p>
+<p>The <strong>Glue Tax</strong> is what we keep paying to maintain, extend and defend that glue. We pay it because more flexible feels better: more serious, more enterprise, more future-proof. Meanwhile we lose sight of what customers actually need.</p>
+<h3 id="more-connection-is-heavier-not-better"><a class="heading-anchor" href="#more-connection-is-heavier-not-better" aria-hidden="true">#</a> More connection is heavier, not better</h3>
+<p>Software is late to this lesson. Other fields learned it first.</p>
+<ul>
+<li><strong>Systems engineering.</strong> Xu et al. studied configuration in widely used system software. Up to 54.1% of parameters were rarely set by any user, and up to 48.5% of configuration issues came from users struggling to find or set the right parameter. In one storage system, 51.9% of parameters could be removed with little impact on existing users [4].</li>
+<li><strong>Marketing.</strong> Thompson, Hamilton and Rust showed that buyers weigh capability more than usability before they use a product, and usability more after. So people pick feature-loaded products and end up less satisfied. The authors named this “feature fatigue” [5].</li>
+<li><strong>Psychology.</strong> In Iyengar and Lepper’s jam study, a display of 24 jams drew more shoppers than a display of 6, yet people were far more likely to buy when they saw the smaller one [6]. The effect does not appear everywhere, and a later meta-analysis found it depends heavily on context [7]. Still, options that attract first and paralyse later will feel familiar to anyone who has opened a settings page.</li>
+<li><strong>Organisational sociology.</strong> Charles Perrow studied accidents such as Three Mile Island and named two dangerous properties: interactive complexity and tight coupling. His sharpest point fits glue well: adding more safety devices, the usual response to a failure, can shrink the safety margin further [8].</li>
+<li><strong>Management science.</strong> Herbert Simon described complex systems as nearly decomposable hierarchies, where parts interact strongly inside a subsystem and weakly between subsystems [9]. That is horizontal complexity in one sentence.</li>
+</ul>
+<p>Every connection is something to understand, test and keep alive. Glue grows faster than the value it connects.</p>
+<p>AI makes this worse because glue is now nearly free to write. In a 2026 survey of 203 developers working with coding agents, 41% said agents often over-engineer solutions [10]. GitHub’s guide to reviewing agent pull requests points to a January 2026 study, “More Code, Less Reuse”, which found that agent-generated changes add more redundancy and technical debt, while reviewers feel better about approving them [11].</p>
+<p>You probably know the meme: someone keeps adding one more feature instead of finding a single customer [12]. We are doing exactly that now, at exponential scale, because every extra feature, flag and integration costs one prompt. Building feels productive. Talking to customers feels uncomfortable. AI removed the friction from the comfortable part.</p>
+<h2 id="what-did-not-change"><a class="heading-anchor" href="#what-did-not-change" aria-hidden="true">#</a> What did not change</h2>
+<ul>
+<li><strong>Domain-Driven Design and boundaries.</strong> Eric Evans argued that a large domain should not share one unified model, but be split into bounded contexts with explicit relationships between them [13][14]. Agents do not make that wrong. They make ignoring it cheaper.</li>
+<li><strong>Conway’s law.</strong> In 1968 Melvin Conway observed that organisations which design systems are “constrained to produce designs which are copies of the communication structures” of those organisations [15]. Anthropic now warns about the same pattern in agent design: one subagent per team, with the architecture “becoming a copy of their org chart” [16].</li>
+<li><strong>Occam’s razor.</strong> Do not multiply entities beyond necessity. If two designs solve the same problem, prefer the one with fewer moving parts.</li>
+<li><strong>Make it exist first.</strong> “Make it work, make it right, make it fast” is usually credited to Kent Beck, though Johnson and Kernighan already wrote it down in Byte in 1983 [17]. You have to make it exist before you can make it better. We forget this now, not because building is hard, but because building more is easy.</li>
+</ul>
+<p>Agent design is quietly relearning management science. OrgAgent organised a multi-agent system like a company, with governance, execution and compliance layers. With GPT-OSS-120B on SQuAD 2.0, the hierarchy beat a flat multi-agent setup by 102.73% while using 74.52% fewer tokens. Gains were smaller with other models [18]. Earlier work on embodied LLM teams found that simply designating a leader improved efficiency, by up to 30% in a three-agent example and by roughly 5 to 10% in the measured experiments [19]. Structure matters, and structure is not the same thing as more.</p>
+<p>Anthropic says it plainly. Its October 2026 guide on folding subagents back into the main loop reports that a single agent with skills frequently beat subagent designs on quality, often at lower cost and latency [16]. One customer saw roughly 2x faster runtime after moving from a multi-agent harness to a single loop. Subagents still have their place, for context bloat, parallel work and conflicting instructions, but the default has moved towards fewer. More agents do not mean better results.</p>
+<h2 id="the-human-side"><a class="heading-anchor" href="#the-human-side" aria-hidden="true">#</a> The human side</h2>
+<p>We also learned something less comfortable. Many people dislike hearing “invest in yourself”, and many dislike reading. That makes this shift hard, because the parts that matter most (fundamentals, design, boundaries) are learned slowly, by reading and by practice.</p>
+<p>Then there is the story that one person can now do the work of five or ten. Maybe on output. Attention is a different budget. A BCG study of 1,488 US workers, published in Harvard Business Review in March 2026, called it “AI brain fry”: mental fatigue from using or overseeing too many AI tools. Reported productivity rose with up to three tools and dropped after that [20].</p>
+<p>Developer research points the same way. The ParallelPilot study of parallel AI coding describes a coordination and monitoring tax on working in parallel [21]. In the survey of 203 developers, 59% found reviewing code they did not write very or extremely demanding [10]. One person supervising ten agents still has one focus span.</p>
+<h2 id="paying-less-tax"><a class="heading-anchor" href="#paying-less-tax" aria-hidden="true">#</a> Paying less tax</h2>
+<p>Would you like a solution for paying less tax? Here is your recipe.</p>
+<p>The idea behind it is simple. The tax grows with every connection you add, not with every customer you serve. Each flag, adapter, integration and extra agent is one more thing to understand, test and keep alive, and none of them does business work on its own. So paying less does not mean using less AI. It means pointing AI’s speed at the business problem and keeping the structure between the parts sparse. Every ingredient below does one of two things: it removes glue, or it stops new glue from being added.</p>
+<ol>
+<li><strong>Start from the customer.</strong> Whether you have 1, 1,000 or a million customers, their needs are usually simple. With AI we can finally meet them quickly. Spend the speed there, not on the glue.</li>
+<li><strong>Prefer horizontal over vertical.</strong> Add a capability that solves a real problem before adding a flag that configures an imaginary one. Every switch is a promise to maintain a combination.</li>
+<li><strong>Merge before you multiply.</strong> Before adding another agent, service or configuration layer, check whether an existing one can absorb the job. Fewer, clearer parts beat many connected ones.</li>
+<li><strong>Build to simplify, or build for agents.</strong> Pieter Levels recently made the same point about creating and consuming: everyone creates, nobody consumes [22]. When creating is cheap, simplicity and seamless functionality become the scarce thing. Either make someone’s life simpler, or make sure agents can use what you build. Friction is everywhere, and removing it is still the best product.</li>
+<li><strong>Optimise for time to market, not cost.</strong> We are in the age of “it costs a lot, let’s get LLM subscriptions and write our own tool.” Money is rarely the constraint anymore. Time to market is, and glue slows it down.</li>
+<li><strong>Review intent, not lines.</strong> PRs mattered most for low-level technical detail, and that is the part agents now write. Agree on the design up front, talk again only when the implementation drifts from the design intent, and merge the rest quickly. I am not alone in asking: a 2026 position paper argues that mandatory human review of routine changes is no longer needed, while keeping it for high-risk and architectural ones [23]. On the other side, a study of 278,790 review conversations across 300 GitHub projects found that agent review suggestions are adopted less often than human ones [24]. Even GitHub suggests asking for an implementation plan before reviewing a large agent PR [11].</li>
+</ol>
+<h2 id="honest-caveats"><a class="heading-anchor" href="#honest-caveats" aria-hidden="true">#</a> Honest caveats</h2>
+<ul>
+<li>The student studies are correlational, and the ETH Zürich authors say so themselves.</li>
+<li>Choice overload is a contested effect. I use it as an illustration, not as proof.</li>
+<li>The “brain fry” figures are self-reported survey data. I rely on The Register’s reporting of the HBR article.</li>
+<li>The Levels post is paraphrased, not quoted, and the Aalto study is described by its first sample only.</li>
+<li>Several AI-era sources are 2026 preprints that have not been peer reviewed yet.</li>
+<li>Vertical and horizontal complexity, glue, and the Glue Tax itself are my own framing, not established terms.</li>
+<li>“Time to market, not cost” and the point about reading are my observations, not measured findings.</li>
+</ul>
+<h2 id="closing"><a class="heading-anchor" href="#closing" aria-hidden="true">#</a> Closing</h2>
+<p>AI did not invent a new kind of engineering. It made the old kind faster and the old mistakes cheaper. The Glue Tax is optional. Start from the customer, keep the structure sparse, make it exist, then make it better. It is the same craft as always, with a much better toolbox.</p>
+<h2 id="references"><a class="heading-anchor" href="#references" aria-hidden="true">#</a> References</h2>
+<ol>
+<li>S. Thorgeirsson, T. B. Weidmann, Z. Su. “Computer Science Achievement and Writing Skills Predict Vibe Coding Proficiency.” CHI '26, April 2026. <a href="https://arxiv.org/abs/2603.14133" target="_blank" rel="noopener noreferrer">arXiv:2603.14133</a></li>
+<li>D. Rinja, E. A. Oliveira, S. López-Pernas, M. Saqr, M. Specht, K. Misiejuk. “Unpacking Vibe Coding: Help-Seeking Processes in Student-AI Interactions While Programming.” 2026. <a href="https://arxiv.org/pdf/2604.27134" target="_blank" rel="noopener noreferrer">arXiv:2604.27134</a></li>
+<li>D. Fernandes, S. Villa, S. Nicholls, O. Haavisto, D. Buschek, A. Schmidt, T. Kosch, C. Shen, R. Welsch. “AI makes you smarter but none the wiser: The disconnect between performance and metacognition.” Computers in Human Behavior, 2026 (online October 2025). doi:10.1016/j.chb.2025.108779. <a href="https://www.aalto.fi/en/news/ai-use-makes-us-overestimate-our-cognitive-performance" target="_blank" rel="noopener noreferrer">Aalto press release</a>, October 29, 2025.</li>
+<li>T. Xu, L. Jin, X. Fan, Y. Zhou, S. Pasupathy, R. Talwadker. “Hey, You Have Given Me Too Many Knobs!: Understanding and Dealing with Over-Designed Configuration in System Software.” ESEC/FSE 2015, pp. 307-319. doi:10.1145/2786805.2786852. <a href="https://dl.acm.org/doi/10.1145/2786805.2786852" target="_blank" rel="noopener noreferrer">ACM</a></li>
+<li>D. V. Thompson, R. W. Hamilton, R. T. Rust. “Feature Fatigue: When Product Capabilities Become Too Much of a Good Thing.” Journal of Marketing Research 42(4), 2005, pp. 431-442. doi:10.1509/jmkr.2005.42.4.431</li>
+<li>S. S. Iyengar, M. R. Lepper. “When Choice is Demotivating: Can One Desire Too Much of a Good Thing?” Journal of Personality and Social Psychology 79(6), 2000. <a href="https://faculty.washington.edu/jdb/345/345%20Articles/Iyengar%20&amp;%20Lepper%20(2000).pdf" target="_blank" rel="noopener noreferrer">PDF</a></li>
+<li>B. Scheibehenne, R. Greifeneder, P. M. Todd. “Can There Ever Be Too Many Options? A Meta-Analytic Review of Choice Overload.” Journal of Consumer Research 37(3), 2010, pp. 409-425. doi:10.1086/651235</li>
+<li>C. Perrow. <em>Normal Accidents: Living with High-Risk Technologies.</em> Basic Books, 1984. Review: N. Pidgeon, <a href="https://www.nature.com/nature/journal/v477/n7365/full/477404a.html" target="_blank" rel="noopener noreferrer">Nature 477, 2011</a></li>
+<li>H. A. Simon. “The Architecture of Complexity.” Proceedings of the American Philosophical Society 106(6), 1962, pp. 467-482. <a href="https://homes.cs.washington.edu/~ztatlock/599z-17sp/papers/complexity-simon-62.pdf" target="_blank" rel="noopener noreferrer">PDF</a></li>
+<li>Y. Wu, D. Wermke, Z. S. Li, K. T. Stolee, B. Xu. “From Delegation to Action Approval: An Exploratory Study of Developers’ Practices in Collaborating with AI Coding Agents.” 2026. <a href="https://arxiv.org/pdf/2611.10058" target="_blank" rel="noopener noreferrer">arXiv:2611.10058</a></li>
+<li>A. Griffiths. “Agent pull requests are everywhere. Here’s how to review them.” GitHub Blog, May 7, 2026. <a href="https://github.blog/ai-and-ml/generative-ai/agent-pull-requests-are-everywhere-heres-how-to-review-them/" target="_blank" rel="noopener noreferrer">Link</a></li>
+<li>The “one more feature instead of a customer” meme. <a href="https://share.google/cfIwPIsF8KmEfQ0WZ" target="_blank" rel="noopener noreferrer">Link 1</a>, <a href="https://share.google/dLTQCmFnV3N5wDf60" target="_blank" rel="noopener noreferrer">Link 2</a></li>
+<li>E. Evans. <em>Domain-Driven Design: Tackling Complexity in the Heart of Software.</em> Addison-Wesley, 2003.</li>
+<li>M. Fowler. “Bounded Context.” January 15, 2014. <a href="https://martinfowler.com/bliki/BoundedContext.html" target="_blank" rel="noopener noreferrer">Link</a></li>
+<li>M. E. Conway. “How Do Committees Invent?” Datamation 14(4), April 1968. <a href="https://www.melconway.com/research/committees.html" target="_blank" rel="noopener noreferrer">Link</a></li>
+<li>D. Sarkis. “Building agents: When to fold subagents into your main agent loop.” Anthropic, October 22, 2026. <a href="https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop" target="_blank" rel="noopener noreferrer">Link</a></li>
+<li>“Make It Work Make It Right Make It Fast.” C2 wiki, citing S. C. Johnson and B. W. Kernighan, Byte, August 1983. <a href="https://kidneybone.com/c2/wiki/MakeItWorkMakeItRightMakeItFast" target="_blank" rel="noopener noreferrer">Link</a></li>
+<li>Y. Wang, X. Shen, Y. Han, M. Backes, P.-Y. Chen, T.-Y. Ho. “OrgAgent: Organize Your Multi-Agent System like a Company.” April 2026. <a href="https://arxiv.org/html/2604.01020v1" target="_blank" rel="noopener noreferrer">arXiv:2604.01020</a></li>
+<li>X. Guo et al. “Embodied LLM Agents Learn to Cooperate in Organized Teams.” 2024. <a href="https://arxiv.org/pdf/2403.12482" target="_blank" rel="noopener noreferrer">arXiv:2403.12482</a></li>
+<li>B. Vigliarolo. “‘AI brain fry’ affects employees managing too many agents.” The Register, March 9, 2026, reporting on BCG, Harvard Business Review, March 2026. <a href="https://www.theregister.com/2026/03/09/ai_brain_fry_managing_agents/" target="_blank" rel="noopener noreferrer">Link</a></li>
+<li>T. Long, W. Shi, H. Mozannar, M. Murad, R. Hosn. “ParallelPilot: Supporting Coordination and Monitoring in Parallel AI Coding.” 2026. <a href="https://arxiv.org/html/2609.33113v1" target="_blank" rel="noopener noreferrer">arXiv:2609.33113</a></li>
+<li>P. Levels (@levelsio). “Everyone creates but nobody consumes.” X, December 4, 2026. <a href="https://x.com/levelsio/status/2128739070125965727" target="_blank" rel="noopener noreferrer">Link</a></li>
+<li>M. Monperrus. “The End of Code Review: Coding Agents Supersede Human Inspection.” 2026. <a href="https://arxiv.org/html/2606.13175v1" target="_blank" rel="noopener noreferrer">arXiv:2606.13175</a></li>
+<li>S. Zhong, S. Noei, Y. Zou, B. Adams. “Human-AI Synergy in Agentic Code Review.” 2026. <a href="https://arxiv.org/abs/2603.15911" target="_blank" rel="noopener noreferrer">arXiv:2603.15911</a></li>
+</ol>
+]]></content:encoded>
+    </item>
     <item>
       <title>The Axis Moved: Specialist vs. Generalist in the Age of AI</title>
       <link>https://mustafarslan.me/blog/specialist-vs-generalist</link>

@@ -65,6 +65,14 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://mustafarslan.me/blog/glue-tax</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mustafarslan.me/blog/glue-tax"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mustafarslan.me/blog/glue-tax?lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mustafarslan.me/blog/glue-tax"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://mustafarslan.me/blog/specialist-vs-generalist</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://mustafarslan.me/blog/specialist-vs-generalist"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://mustafarslan.me/blog/specialist-vs-generalist?lang=tr"/>
@@ -217,10 +225,26 @@
     <priority>0.4</priority>
   </url>
   <url>
+    <loc>https://mustafarslan.me/tags/Complexity</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mustafarslan.me/tags/Complexity"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mustafarslan.me/tags/Complexity?lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mustafarslan.me/tags/Complexity"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
     <loc>https://mustafarslan.me/tags/Context%20Engineering</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://mustafarslan.me/tags/Context%20Engineering"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://mustafarslan.me/tags/Context%20Engineering?lang=tr"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mustafarslan.me/tags/Context%20Engineering"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://mustafarslan.me/tags/Craftsmanship</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mustafarslan.me/tags/Craftsmanship"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mustafarslan.me/tags/Craftsmanship?lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mustafarslan.me/tags/Craftsmanship"/>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>
