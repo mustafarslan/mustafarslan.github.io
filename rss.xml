@@ -5,8 +5,64 @@
     <link>https://mustafarslan.me</link>
     <description>Ideas, notes, and shorter-form writing.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 06 Dec 2026 16:36:41 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 13:55:21 GMT</lastBuildDate>
     <atom:link href="https://mustafarslan.me/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Review the Decision, Not the Diff</title>
+      <link>https://mustafarslan.me/blog/review-the-decision-not-the-diff</link>
+      <guid isPermaLink="true">https://mustafarslan.me/blog/review-the-decision-not-the-diff</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Coding got cheap, judgement did not. Pull requests should move from reviewing diffs to reviewing decisions: one PR for the thinking, one for the result.</description>
+      <content:encoded><![CDATA[<p><em>Coding got cheap. Judgement did not. Our pull requests should follow.</em></p>
+<p>In <a href="https://mustafarslan.me/blog/glue-tax" target="_blank" rel="noopener noreferrer">Glue Tax</a> I gave pull requests one point: review intent, not lines [1]. This post is that point, expanded.</p>
+<h2 id="what-a-pr-used-to-buy-us"><a class="heading-anchor" href="#what-a-pr-used-to-buy-us" aria-hidden="true">#</a> What a PR used to buy us</h2>
+<p>Before AI, a pull request was doing four jobs at once:</p>
+<ul>
+<li><strong>Approach.</strong> Was this the best way to solve the task, at both the low and the high level?</li>
+<li><strong>Craft.</strong> Best practices, performance, production readiness, resilience.</li>
+<li><strong>Correctness.</strong> Is the business logic right? Are edge cases covered? Do failures fail safe or fail fast, on purpose?</li>
+<li><strong>Gatekeeping.</strong> A reviewer could lift up a developer who was new to the product or earlier in their career.</li>
+</ul>
+<p>The expensive part was writing the code. Writing it was also how we discovered the codebase’s limits, and whether the task could be done as described at all. So the PR became the place where technical decisions, business trade-offs and quality control all met, attached to a diff.</p>
+<h2 id="what-changed"><a class="heading-anchor" href="#what-changed" aria-hidden="true">#</a> What changed</h2>
+<p>Writing code is now cheap. So is understanding an unfamiliar codebase, finding its limits, and producing performant, production-ready code. Agents do a fast first pass of all of it, and they do it best when tests and clear boundaries constrain them.</p>
+<p>Two things did not get cheaper: choosing the technical direction, and making sure the business logic is right. Both need judgement. Yet our review process still puts that judgement at the end, buried in hundreds of lines that an agent wrote in minutes.</p>
+<p>Even GitHub’s own guidance on reviewing agent pull requests suggests asking for an implementation plan before reviewing a large one [2]. That is the right instinct. I would make it the process.</p>
+<h2 id="two-prs"><a class="heading-anchor" href="#two-prs" aria-hidden="true">#</a> Two PRs</h2>
+<p><strong>1. The decision PR.</strong> Before any implementation, open a PR that holds an Architecture Decision Record plus the business case. Context, decision, consequences [3]. Business rules, edge cases, failure behaviour, what is out of scope. This is where the real humans spend their time, and as many of them as the decision needs.</p>
+<p><strong>2. The delivery PR.</strong> Once the decision PR is approved, the developer implements the whole feature with Claude or any other agent. When it is complete, MVP style, open one PR for it. Review it against the approved decision, not line by line, using acceptance tests and checks derived from the decision.</p>
+<p><strong>In between: amendments.</strong> Implementation always uncovers something the design missed. When it does, open a small amendment PR against the decision record, discuss it, approve it, carry on.</p>
+<p>In the best case that is two PRs per feature: one for the thinking, one for the result. Everything in between is a change to the thinking, not to the code.</p>
+<pre><code>Decision PR (ADR + business case)
+        │  approved
+        ▼
+Implementation with agents ──► Amendment PR(s) to the decision
+        │  complete
+        ▼
+Delivery PR (reviewed against the decision)
+</code></pre>
+<h2 id="not-new-just-moved"><a class="heading-anchor" href="#not-new-just-moved" aria-hidden="true">#</a> Not new, just moved</h2>
+<p>None of the parts are new. Michael Nygard proposed ADRs in 2011 as short text files kept in the repository next to the code [3]. Teams already review ADRs through pull requests; one experience report describes exactly that, including ADRs that got stuck in a review and fix cycle [4]. What changes is the weight. The decision PR becomes the main review, and the code PR becomes a confirmation.</p>
+<h2 id="honest-caveats"><a class="heading-anchor" href="#honest-caveats" aria-hidden="true">#</a> Honest caveats</h2>
+<ul>
+<li>One large delivery PR goes against the long-standing advice to keep PRs small. It only works if the decision record is precise enough to review against.</li>
+<li>Gatekeeping and mentoring do not disappear, they move: the decision PR is now where a less experienced developer learns, before any code exists.</li>
+<li>Some changes still deserve line-level human review. Even the paper arguing for the end of mandatory code review keeps it for high-risk and architectural changes [5], though that paper is a 2026 preprint and not yet peer reviewed. Security, money and data migrations belong here.</li>
+<li>Decision reviews can stall, as the ADR experience report shows [4]. A decision PR needs an owner and a deadline.</li>
+<li>This is a proposal from my own practice, not a measured result.</li>
+</ul>
+<h2 id="closing"><a class="heading-anchor" href="#closing" aria-hidden="true">#</a> Closing</h2>
+<p>The PR was never really about the diff. It was about the decisions inside it. AI moved the cost from writing to deciding, so the review should move with it. Discuss the decision in depth, let agents build, and review the result against what you agreed.</p>
+<h2 id="references"><a class="heading-anchor" href="#references" aria-hidden="true">#</a> References</h2>
+<ol>
+<li>M. Arslan. “Glue Tax: A problem ‘proudly’ created by AI.” mustafarslan.me, December 6, 2026. <a href="https://mustafarslan.me/blog/glue-tax" target="_blank" rel="noopener noreferrer">Link</a></li>
+<li>A. Griffiths. “Agent pull requests are everywhere. Here’s how to review them.” GitHub Blog, May 7, 2026. <a href="https://github.blog/ai-and-ml/generative-ai/agent-pull-requests-are-everywhere-heres-how-to-review-them/" target="_blank" rel="noopener noreferrer">Link</a></li>
+<li>M. Nygard. “Documenting Architecture Decisions.” Cognitect blog, November 15, 2011. <a href="https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions" target="_blank" rel="noopener noreferrer">Link</a></li>
+<li>M. Keeling, J. Runde. “Share the Load: Distribute Design Authority with Architecture Decision Records.” Agile Alliance experience report, 2018. <a href="https://www.agilealliance.org/?p=8045735" target="_blank" rel="noopener noreferrer">Link</a></li>
+<li>M. Monperrus. “The End of Code Review: Coding Agents Supersede Human Inspection.” 2026. <a href="https://arxiv.org/html/2606.13175v1" target="_blank" rel="noopener noreferrer">arXiv:2606.13175</a></li>
+</ol>
+]]></content:encoded>
+    </item>
     <item>
       <title>Glue Tax: A problem &quot;proudly&quot; created by AI</title>
       <link>https://mustafarslan.me/blog/glue-tax</link>

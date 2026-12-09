@@ -65,6 +65,14 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://mustafarslan.me/blog/review-the-decision-not-the-diff</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mustafarslan.me/blog/review-the-decision-not-the-diff"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mustafarslan.me/blog/review-the-decision-not-the-diff?lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mustafarslan.me/blog/review-the-decision-not-the-diff"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://mustafarslan.me/blog/glue-tax</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://mustafarslan.me/blog/glue-tax"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://mustafarslan.me/blog/glue-tax?lang=tr"/>
@@ -221,6 +229,14 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://mustafarslan.me/tags/Careers"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://mustafarslan.me/tags/Careers?lang=tr"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mustafarslan.me/tags/Careers"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://mustafarslan.me/tags/Code%20Review</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mustafarslan.me/tags/Code%20Review"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mustafarslan.me/tags/Code%20Review?lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mustafarslan.me/tags/Code%20Review"/>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>
